@@ -6,6 +6,7 @@ category: Jekyll
 layout: post
 ---
 
+https://www.youtube.com/watch?v=ztTqoSgC-4U&list=PLpaDQu7aewDqyfyJ5NJRb-_aQHRww1IU8&index=1
 
 Durante décadas, Alemania ha vivido con una línea roja que es el cordón sanitario a la ultraderecha para impedir directamente que gobernara.
 
