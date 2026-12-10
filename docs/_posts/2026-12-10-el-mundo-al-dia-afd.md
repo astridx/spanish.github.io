@@ -1,5 +1,5 @@
 ---
-title: AfD: la ultraderecha rompe el último tabú de Alemania
+title: La ultraderecha rompe el último tabú de Alemania
 author: Astrid
 date: 2026-12-10
 category: Jekyll
